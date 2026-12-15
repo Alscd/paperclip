@@ -42,7 +42,7 @@ export default defineConfig(({ mode }) => ({
   },
   preview: {
     port: 3101,
-    host: "0.0.0.0",
+    host: "127.0.0.1",
     allowedHosts: true,
     proxy: apiProxy,
   },

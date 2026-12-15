@@ -47,3 +47,5 @@ overrides:
   # Parsers and highlighters must share NodeProp IDs from one Lezer instance.
   # Mixed copies can interpret unrelated node metadata as highlighting tags.
   "@lezer/common": "^1.5.2"
+  # Vite CVE-2026-140097 (GHSA-p4f5-76q4-ffq7): vitest must not resolve a vulnerable vite.
+  "vitest>vite": "^8.2.6"
